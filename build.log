@@ -1,0 +1,41 @@
+
+> space-os-frontend@0.1.0 build
+> next build
+
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+   ▲ Next.js 15.5.6
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 28.3s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/11) ...
+   Generating static pages (2/11) 
+   Generating static pages (5/11) 
+   Generating static pages (8/11) 
+ ✓ Generating static pages (11/11)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ○ /                                     1.6 kB         139 kB
+├ ○ /_not-found                             1 kB         103 kB
+├ ○ /dashboard                           2.54 kB         161 kB
+├ ○ /dashboard/consciousness             2.87 kB         264 kB
+├ ○ /dashboard/entropy                    2.9 kB         264 kB
+├ ○ /dashboard/knowledge                 2.78 kB         161 kB
+├ ○ /dashboard/processes                 3.53 kB         265 kB
+├ ○ /dashboard/safety                    2.61 kB         161 kB
+└ ○ /dashboard/settings                  2.72 kB         140 kB
++ First Load JS shared by all             102 kB
+  ├ chunks/255-a78b69fc76e8afca.js       45.5 kB
+  ├ chunks/4bd1b696-409494caf8c83275.js  54.2 kB
+  └ other shared chunks (total)          1.97 kB
+
+
+○  (Static)  prerendered as static content
+
